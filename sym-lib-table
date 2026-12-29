@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "LMR54406DBVR") (type "KiCad") (uri "${KIPRJMOD}/LMR54406DBVR/KiCADv6/2026-12-24_18-31-33.kicad_sym") (options "") (descr ""))
+)
